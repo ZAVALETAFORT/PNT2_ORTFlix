@@ -17,7 +17,8 @@ export default function LoginPage() {
   const [error, setError] = useState("");
   const [cargando, setCargando] = useState(false);
 
-  async function handleSubmit(e) {
+  
+  async function handleSubmit(e) {  //RECIBE LAS CREDENCIALES Y VALIDA
     e.preventDefault();
     setError("");
 
@@ -29,7 +30,7 @@ export default function LoginPage() {
     setCargando(true);
 
     try {
-      const response = await fetch(`${API_URL}/api/users/login`, {
+      const response = await fetch(`${API_URL}/api/users/login`, { //manda credenciales a la API del profe
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email: email.trim(), password }),

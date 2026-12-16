@@ -8,7 +8,7 @@ import estilos from "./Header.module.css";
 export default function Header() {
   const router = useRouter();
   // La sesión sale del contexto: cuando alguien inicia o cierra sesión, el header se actualiza solo
-  const { usuario: user, cerrarSesion } = useAuth();
+  const { usuario: user, cerrarSesion } = useAuth(); //ACTUALIZA EL MENU SEGUN USUARIO LOGUEADO
 
   function salir() {
     cerrarSesion();

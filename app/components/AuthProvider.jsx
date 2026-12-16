@@ -25,7 +25,7 @@ export function AuthProvider({ children }) {
   }, []);
 
   // La usa el login después de autenticar
-  function guardarSesion(nuevoToken, nuevoUsuario) {
+  function guardarSesion(nuevoToken, nuevoUsuario) { //GUARDA SESSION EN CONTEXTO Y LOCALSTORAGE
     localStorage.setItem("token", nuevoToken);
     localStorage.setItem("user", JSON.stringify(nuevoUsuario));
     localStorage.setItem("userEmail", nuevoUsuario.email);
